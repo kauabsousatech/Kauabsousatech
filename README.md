@@ -2,7 +2,7 @@
 
 **`Desenvolvedor Back-end`**
 
-Me chamo Kauã, tenho 20 anos e sou javeiro. Faço faculdade de Ciências da computação, estou no quarto semestre, e estudo desenvolvimento back-end. Tenho interesse em programar algumas bobagens ou sisteminhas relacionados a jogos que gosto.
+Me chamo Kauã, tenho 20 anos e sou javeiro. Faço faculdade de Ciências da computação, estou no sexto semestre, e estudo desenvolvimento back-end. Tenho interesse em programar algumas bobagens ou sisteminhas relacionados a jogos que gosto.
 
 <p align="left">
     <a href="https://github.com/Kauasousadev?tab=repositories&sort=stargazers">
