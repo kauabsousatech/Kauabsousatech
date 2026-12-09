@@ -33,9 +33,9 @@
 
 > *"Futuro engenheiro de IA, que de vez em quando coda besteira."*
 
-Me chamo **Kauã Batista de Sousa** e sou desenvolvedor **back-end** em formação. Estou no **8º semestre de Ciência da Computação** e meu dia a dia é dividido entre APIs em **Java + Spring**, modelagem de dados e experimentos com **LLMs**.
+Me chamo **Kauã Batista de Sousa** e sou estudante de Engenharia de IA. Estou no **8º semestre de Ciência da Computação** e meu dia a dia é dividido entre brincar com agentes de IA e com Marketing Digital.
 
-Gosto de pegar ideia solta e transformar em sistema funcionando: um endpoint, um banco, um agente que resolve o trabalho chato. De preferência com um `docker run` no final.
+Enquanto tiver token largo um agente pra resolver o trabalho chato, um canal dark, UGC de afiliado ou sistema meu.
 
 ```console
 kaua@dev:~$ whoami
@@ -44,7 +44,7 @@ desenvolvedor back-end · estudante de AI engineering
 kaua@dev:~$ cat foco.txt
 1. escrever back-end que aguenta produção
 2. colocar IA dentro de produto de verdade (não só no chat)
-3. medir se a resposta ficou boa — a parte que separa demo de software
+3. medir se a resposta ficou boa
 ```
 
 **Atualmente**
