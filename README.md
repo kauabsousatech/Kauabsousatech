@@ -52,7 +52,7 @@ kaua@dev:~$ cat foco.txt
 - 🎓 fechando a graduação em Ciência da Computação
 - 🧠 estudando **LLMs, RAG e agentes** aplicados a back-end
 - 🛠️ construindo projetos que juntam API + automação + IA
-- 🎮 nas horas vagas, uns sisteminhas relacionados a jogos
+- 🎮 muito de vez em quando codo bobagem
 
 ---
 
@@ -75,9 +75,7 @@ kaua@dev:~$ cat foco.txt
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI API" />
-  <img src="https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude API" />
   <img src="https://img.shields.io/badge/MCP-1f6feb?style=for-the-badge&logoColor=white" alt="Model Context Protocol" />
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
   <img src="https://img.shields.io/badge/pgvector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="pgvector" />
 </p>
 
@@ -99,39 +97,19 @@ Meu objetivo não é só "usar ChatGPT": é entender o que acontece entre o prom
 
 | Trilha | O que estou estudando | Progresso |
 | :------ | :--------------------- | :-------- |
-| **Fundamentos de LLM** | tokens, janela de contexto, embeddings, temperatura, custo por token | `███████░░░` |
-| **Prompt Engineering** | few-shot, *structured output* (JSON Schema), function calling | `███████░░░` |
-| **RAG** | chunking, busca vetorial, re‑ranking, citação de fontes | `█████░░░░░` |
-| **Agentes** | tool use, loop ReAct, MCP, orquestração de ferramentas | `████░░░░░░` |
-| **Python para IA** | FastAPI, SDKs, async, streaming de resposta | `██████░░░░` |
-| **Evals & observabilidade** | golden set, testes de regressão, tracing de chamadas | `██░░░░░░░░` |
-| **Deploy & custo** | cache, filas, rate limit, monitoramento de gasto | `██░░░░░░░░` |
-
-```text
-usuário ──▶ API (Spring Boot / FastAPI)
-                 │
-                 ├──▶ embeddings ──▶ vector store (pgvector)
-                 │                          │
-                 └────── contexto ◀─────────┘
-                              │
-                        ┌─────┴─────┐
-                        ▼           ▼
-                   prompt/tools    guardrails
-                        │
-                        ▼
-                LLM ──▶ resposta + fontes
-```
-
-**Estudando agora:** montar um RAG de ponta a ponta (ingestão → busca → resposta citada) e, principalmente, **medir** se a resposta ficou boa. Essa é a parte que separa demo bonita de software confiável.
-
----
+| **Fundamentos de LLM** | tokens, janela de contexto, embeddings, temperatura, custo por token |
+| **Prompt Engineering** | few-shot, *structured output* (JSON Schema), function calling |
+| **RAG** | chunking, busca vetorial, re‑ranking, citação de fontes |
+| **Agentes** | tool use, loop ReAct, MCP, orquestração de ferramentas |
+| **Python para IA** | FastAPI, SDKs, async, streaming de resposta |
+| **Evals & observabilidade** | golden set, testes de regressão, tracing de chamadas |
+| **Deploy & custo** | cache, filas, rate limit, monitoramento de gasto |
 
 ## 🚀 Projetos em destaque
 
 | Projeto | O que é |
 | :------ | :------ |
 | [**garimpo**](https://github.com/kauabsousatech/garimpo) | Prospecção open source do Google Maps ao Pix: acha negócios, gera site‑prévia, conversa no WhatsApp e cobra. Expoe API para agentes (Claude Code, Codex, n8n). |
-| [**Gerador de mensagem com meme**](https://github.com/kauabsousatech/Gerador-de-mensagem-automatica-com-meme) | Aplicação server side em Java que gera imagens com texto e envia automaticamente. |
 | [**aprendendo-api-rest**](https://github.com/kauabsousatech/aprendendo-api-rest) | API REST de controle de estoque com autenticação via Spring Security. |
 | [**kakasousadev.github.io**](https://github.com/kauabsousatech/kakasousadev.github.io) | Meu portfólio — [versão online](https://kauabsousatech.github.io/kakasousadev.github.io/). |
 
@@ -179,7 +157,7 @@ usuário ──▶ API (Spring Boot / FastAPI)
 
 <div align="center">
 
-*"Primeiro faça funcionar. Depois faça certo. Depois faça bonito."*
+*"Pense no preço que é fazer alguém pensar num mundo onde botam um preço na cabeça de quem pensa. - BK'"*
 
 Quer trocar ideia sobre back-end, IA ou algum projeto? **Me chama** — [@kauabsousatech](https://github.com/kauabsousatech)
 
