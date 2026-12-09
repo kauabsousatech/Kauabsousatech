@@ -29,9 +29,9 @@
 
 ---
 
-## 🧩 Sobre mim
+## 🔥 Sobre mim
 
-> *"Futuro engenheiro de IA, que quase nunca coda besteira."*
+> *"Futuro engenheiro de IA, que de vez em quando coda besteira."*
 
 Me chamo **Kauã Batista de Sousa** e sou desenvolvedor **back-end** em formação. Estou no **8º semestre de Ciência da Computação** e meu dia a dia é dividido entre APIs em **Java + Spring**, modelagem de dados e experimentos com **LLMs**.
 
@@ -76,7 +76,6 @@ kaua@dev:~$ cat foco.txt
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI API" />
   <img src="https://img.shields.io/badge/MCP-1f6feb?style=for-the-badge&logoColor=white" alt="Model Context Protocol" />
-  <img src="https://img.shields.io/badge/pgvector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="pgvector" />
 </p>
 
 **Ferramentas**
