@@ -34,9 +34,9 @@
     <rect x="1120" y="228" width="12" height="12" fill-opacity=".2"/>
   </g>
 
-  <text x="64" y="104" font-family="'IBM Plex Mono','Courier New',monospace" font-size="14" letter-spacing="3.4" fill="#C89B3C">BACK-END • AI ENGINEERING</text>
+  <text x="64" y="104" font-family="'IBM Plex Mono','Courier New',monospace" font-size="14" letter-spacing="3.4" fill="#C89B3C">BACK-END • ENGENHARIA DE IA</text>
   <text x="62" y="176" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="64" font-weight="700" letter-spacing="-1.5" fill="#F5F3F0">Kauã Batista</text>
-  <text x="64" y="214" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#C4C7C7">Java + Spring Boot · Python + LLMs · RAG, agentes e evals</text>
+  <text x="64" y="214" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#C4C7C7">Back-end e Engenharia de IA aplicada</text>
   <text x="64" y="252" font-family="'IBM Plex Mono','Courier New',monospace" font-size="14" letter-spacing="1.2" fill="#8E9192">@kauabsousatech · Brasil</text>
 
   <rect x="0" y="298" width="1200" height="2" fill="#C89B3C" opacity=".35"/>

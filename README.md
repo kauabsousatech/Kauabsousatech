@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="assets/banner.svg" width="100%" alt="Kauã Batista — back-end e engenharia de IA" />
+  <img src="assets/banner.svg?v=2" width="100%" alt="Kauã Batista — Back-end e Engenharia de IA aplicada" />
 </div>
 
 <div align="center">
   <a href="https://kauabsousatech.github.io/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1400&color=C89B3C&center=true&vCenter=true&width=620&lines=Java+%2B+Spring+Boot+no+back-end;Python+%2B+LLMs+rumo+a+AI+Engineering;Construindo+APIs+que+pensam;8%C2%BA+semestre+de+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o" alt="Java + Spring Boot no back-end; Python + LLMs rumo a AI Engineering" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1400&color=C89B3C&center=true&vCenter=true&width=620&lines=Back-end+e+Engenharia+de+IA+aplicada;Do+prompt+%C3%A0+produ%C3%A7%C3%A3o;Construindo+sistemas+confi%C3%A1veis" alt="Back-end e Engenharia de IA aplicada; Do prompt à produção; Construindo sistemas confiáveis" />
   </a>
 </div>
 
@@ -28,36 +28,58 @@
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## 🔥 Sobre mim
+## Sobre
 
-> *"Futuro engenheiro de IA, que de vez em quando coda besteira."*
-
-Me chamo **Kauã Batista de Sousa** e sou estudante de Engenharia de IA. Estou no **8º semestre de Ciência da Computação** e meu dia a dia é dividido entre brincar com agentes de IA e com Marketing Digital.
-
-Enquanto tiver token largo: um agente pra resolver o trabalho chato, um canal dark, UGC de afiliado ou sistema meu.
+Sou Kauã Batista de Sousa — estou concluindo minha graduação em Ciência da Computação, estudando Engenharia de IA, brincando com agentes de IA e explorando o marketing digital.
 
 ```console
-kaua@dev:~$ whoami
-desenvolvedor back-end · estudante de AI engineering
-
-kaua@dev:~$ cat foco.txt
-1. escrever back-end que aguenta produção
-2. colocar IA dentro de produto de verdade (não só no chat)
-3. medir se a resposta ficou boa
+kaua@tech:~$ cat foco.txt
+1. Desenvolver sistemas com propósito.
+2. Colocar IA dentro de produto de verdade (não só no chat).
+3. Testar o que funciona no marketing digital.
+4. E me qualificar cada vez mais!
 ```
-
-**Atualmente**
-
-- 🎓 fechando a graduação em Ciência da Computação
-- 🧠 estudando **LLMs, RAG e agentes** aplicados a back-end
-- 🛠️ construindo projetos que juntam API + automação + IA
-- 🎮 muito de vez em quando codo bobagem
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## 🛠️ Stack
+<sub>REPOSITÓRIOS NO GITHUB</sub>
 
-**Back-end & dados**
+## Projetos que estou trabalhando
+
+Automação orientada a produção, APIs para agentes, Forks e brincadeirinhas.
+
+| Projeto | Stack | O que é |
+| :------ | :---- | :------ |
+| [**Fork: garimpo**](https://github.com/kauabsousatech/garimpo) | TypeScript · API para agentes · Automação | Pipeline open source de prospecção do Google Maps ao Pix: encontra negócios locais, gera site de prévia, faz a abordagem no WhatsApp e expõe API para agentes como Claude Code, Codex e n8n. |
+| [**aprendendo&#8209;api&#8209;rest**](https://github.com/kauabsousatech/aprendendo-api-rest) | Java · Spring Boot · Security | API REST de controle de estoque com autenticação via Spring Boot e Spring Security, com endpoints estruturados, validação e integridade dos dados relacionais. |
+| [**Gerador de mensagem e imagem**](https://github.com/kauabsousatech/Gerador-de-mensagem-automatica-com-meme) | Java · Automação server-side | Aplicação server-side em Java para composição programática de texto sobre imagem e envio automatizado de mensagens. |
+| [**Tamagoat**](https://github.com/kauabsousatech/tamagoat) | Tamagochi mogger | Joguinho tamagochi-like de personagem 67 42 moggado beta. Bobagem. |
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<sub>ROADMAP DE ENGENHARIA DE IA</sub>
+
+## Do prompt à produção
+
+Não é só chamar uma API de chat: é entender o que acontece entre o prompt e a resposta e entregar comportamento confiável dentro de sistemas reais.
+
+| Trilha | O que estou estudando | Status |
+| :------ | :--------------------- | :-----: |
+| **Fundamentos de LLM** | Tokens, janela de contexto, embeddings, temperatura e custo por token. | <img src="assets/check.svg" width="14" height="14" alt="Concluído" /> |
+| **Prompt Engineering** | Few-shot, saída estruturada com JSON Schema e function calling determinístico. | <img src="assets/check.svg" width="14" height="14" alt="Concluído" /> |
+| **Python para IA** | Serviços FastAPI, SDKs de modelo, execução assíncrona e streaming de resposta. | <img src="assets/check.svg" width="14" height="14" alt="Concluído" /> |
+| **Arquiteturas de RAG** | Chunking de documentos, busca vetorial, re-ranking e citação verificável de fontes. | <img src="assets/dash.svg" width="14" height="14" alt="Em estudo" /> |
+| **Agentes de IA & MCP** | Tool use, loops ReAct, Model Context Protocol e orquestração de múltiplas ferramentas. | <img src="assets/dash.svg" width="14" height="14" alt="Em estudo" /> |
+| **Evals & Observabilidade** | Datasets golden, suítes de regressão automatizadas e tracing de chamadas ao LLM. | <img src="assets/dash.svg" width="14" height="14" alt="Em estudo" /> |
+| **Deploy & Controle de custo** | Cache semântico, filas assíncronas, rate limit e monitoramento de gasto para manter a IA rápida e viável. | <img src="assets/dash.svg" width="14" height="14" alt="Em estudo" /> |
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<sub>ARSENAL TÉCNICO</sub>
+
+## Stack de engenharia
+
+**Back-end & Dados**
 
 <p>
   <img src="https://img.shields.io/badge/Java-2A2A2A?style=for-the-badge&logo=openjdk&logoColor=C89B3C" alt="Java" />
@@ -68,54 +90,38 @@ kaua@dev:~$ cat foco.txt
   <img src="https://img.shields.io/badge/C%2B%2B-2A2A2A?style=for-the-badge&logo=cplusplus&logoColor=C89B3C" alt="C++" />
 </p>
 
-**IA & automação — em estudo**
+**IA & Automação**
 
 <p>
   <img src="https://img.shields.io/badge/Python-2A2A2A?style=for-the-badge&logo=python&logoColor=C89B3C" alt="Python" />
   <img src="https://img.shields.io/badge/FastAPI-2A2A2A?style=for-the-badge&logo=fastapi&logoColor=C89B3C" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/OpenAI_API-2A2A2A?style=for-the-badge&logo=openai&logoColor=C89B3C" alt="OpenAI API" />
   <img src="https://img.shields.io/badge/MCP-2A2A2A?style=for-the-badge&logoColor=C89B3C" alt="Model Context Protocol" />
 </p>
 
-**Ferramentas**
+**Ferramentas & Infra**
 
 <p>
   <img src="https://img.shields.io/badge/Git-2A2A2A?style=for-the-badge&logo=git&logoColor=C89B3C" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-2A2A2A?style=for-the-badge&logo=github&logoColor=C89B3C" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Insomnia-2A2A2A?style=for-the-badge&logo=insomnia&logoColor=C89B3C" alt="Insomnia" />
   <img src="https://img.shields.io/badge/Docker-2A2A2A?style=for-the-badge&logo=docker&logoColor=C89B3C" alt="Docker" />
   <img src="https://img.shields.io/badge/Linux-2A2A2A?style=for-the-badge&logo=linux&logoColor=C89B3C" alt="Linux" />
+  <img src="https://img.shields.io/badge/Insomnia-2A2A2A?style=for-the-badge&logo=insomnia&logoColor=C89B3C" alt="Insomnia" />
 </p>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## 🧠 AI Engineering — trilha de estudos
+<sub>HORIZONTES</sub>
 
-Meu objetivo não é só "usar ChatGPT": é entender o que acontece entre o prompt e a resposta, e como entregar isso de forma confiável dentro de um sistema.
+## Pesquisa & Serviços de cliente
 
-| Trilha | O que estou estudando |
-| :------ | :--------------------- |
-| **Fundamentos de LLM** | tokens, janela de contexto, embeddings, temperatura, custo por token |
-| **Prompt Engineering** | few-shot, *structured output* (JSON Schema), function calling |
-| **RAG** | chunking, busca vetorial, re‑ranking, citação de fontes |
-| **Agentes** | tool use, loop ReAct, MCP, orquestração de ferramentas |
-| **Python para IA** | FastAPI, SDKs, async, streaming de resposta |
-| **Evals & observabilidade** | golden set, testes de regressão, tracing de chamadas |
-| **Deploy & custo** | cache, filas, rate limit, monitoramento de gasto |
-
-<img src="assets/divider.svg" width="100%" alt="" />
-
-## 🚀 Projetos em destaque
-
-| Projeto | O que é |
+| Frente | O que é |
 | :------ | :------ |
-| [**garimpo**](https://github.com/kauabsousatech/garimpo) | Prospecção open source do Google Maps ao Pix: acha negócios, gera site‑prévia, conversa no WhatsApp e cobra. Expõe API para agentes (Claude Code, Codex, n8n). |
-| [**aprendendo&#8209;api&#8209;rest**](https://github.com/kauabsousatech/aprendendo-api-rest) | API REST de controle de estoque com autenticação via Spring Security. |
-| [**portfólio**](https://github.com/kauabsousatech/kauabsousatech.github.io) | Meu portfólio — [versão online](https://kauabsousatech.github.io/). |
+| **IHC & Engenharia de prompts**<br><sub>Pesquisa acadêmica</sub> | Investigação do padrão de Interação-Humano-Computador entre jovens de 14 a 20 anos e modelos de IA generativas. Em desenvolvimento. <br><sub>Arquivo — em breve</sub> |
+| **Landing pages & fluxos de IA**<br><sub>Consultoria & build</sub> | Landing pages de alta conversão com captura de leads automatizada, integrações de WhatsApp e agentes, e back-ends de API sob medida para fundadores e negócios digitais. <br><sub>Aberto para projetos · [Solicitar escopo](https://x.com/Kauasousatech)</sub> |
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## 📊 Estatísticas
+## Estatísticas
 
 <div align="center">
 
@@ -142,14 +148,19 @@ Meu objetivo não é só "usar ChatGPT": é entender o que acontece entre o prom
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
+<sub>CONTATO</sub>
+
+## Vamos construir sistemas confiáveis.
+
 <div align="center">
 
-*"Pense no preço que é fazer alguém pensar num mundo onde botam um preço na cabeça de quem pensa. - BK'"*
+*"Pense no preço que é fazer alguém pensar num mundo onde botam um preço na cabeça de quem pensa."*<br>
+— **BK'**, Movimento
 
 <br>
 
-Quer trocar ideia sobre back-end, IA ou algum projeto? **Me chama** — [@kauabsousatech](https://github.com/kauabsousatech)
+[GitHub](https://github.com/kauabsousatech) · [X · @Kauasousatech](https://x.com/Kauasousatech) · [Repositórios](https://github.com/kauabsousatech?tab=repositories)
 
-<sub>© 2026 Kauã Batista de Sousa · Brasil</sub>
+<sub>© 2026 Kauã Batista de Sousa · Brasil · Dados de github.com/kauabsousatech</sub>
 
 </div>
