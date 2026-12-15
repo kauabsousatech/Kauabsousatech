@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Kauã Batista — back-end e engenharia de IA">
+  <rect width="1200" height="300" fill="#131313"/>
+
+  <g stroke="#2A2A2A" stroke-width="1">
+    <path d="M0 60h1200M0 120h1200M0 180h1200M0 240h1200"/>
+    <path d="M60 0v300M180 0v300M300 0v300M420 0v300M540 0v300M660 0v300M780 0v300M900 0v300M1020 0v300M1140 0v300"/>
+  </g>
+
+  <g fill="none" stroke="#C89B3C">
+    <circle cx="960" cy="150" r="54" stroke-opacity=".45"/>
+    <circle cx="960" cy="150" r="82" stroke-opacity=".18"/>
+    <circle cx="960" cy="150" r="110" stroke-opacity=".07"/>
+  </g>
+
+  <g stroke="#C89B3C" stroke-width="1.4" stroke-opacity=".65">
+    <path d="M960 150 L1030 104 H1108"/>
+    <path d="M960 150 L1018 196 H1096"/>
+    <path d="M1030 104 L1018 196"/>
+  </g>
+
+  <g fill="#F0BF5C">
+    <circle cx="960" cy="150" r="4.5"/>
+    <circle cx="1030" cy="104" r="3"/>
+    <circle cx="1108" cy="104" r="3"/>
+    <circle cx="1018" cy="196" r="3"/>
+    <circle cx="1096" cy="196" r="3"/>
+  </g>
+
+  <g fill="#C89B3C" stroke="#C89B3C">
+    <rect x="1040" y="228" width="12" height="12" fill-opacity=".2"/>
+    <rect x="1060" y="228" width="12" height="12" fill-opacity=".09"/>
+    <rect x="1080" y="228" width="12" height="12" fill-opacity=".2"/>
+    <rect x="1100" y="228" width="12" height="12" fill-opacity=".09"/>
+    <rect x="1120" y="228" width="12" height="12" fill-opacity=".2"/>
+  </g>
+
+  <text x="64" y="104" font-family="'IBM Plex Mono','Courier New',monospace" font-size="14" letter-spacing="3.4" fill="#C89B3C">BACK-END • AI ENGINEERING</text>
+  <text x="62" y="176" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="64" font-weight="700" letter-spacing="-1.5" fill="#F5F3F0">Kauã Batista</text>
+  <text x="64" y="214" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#C4C7C7">Java + Spring Boot · Python + LLMs · RAG, agentes e evals</text>
+  <text x="64" y="252" font-family="'IBM Plex Mono','Courier New',monospace" font-size="14" letter-spacing="1.2" fill="#8E9192">@kauabsousatech · Brasil</text>
+
+  <rect x="0" y="298" width="1200" height="2" fill="#C89B3C" opacity=".35"/>
+</svg>

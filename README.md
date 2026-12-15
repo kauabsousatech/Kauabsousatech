@@ -1,33 +1,32 @@
 <div align="center">
+  <img src="assets/banner.svg" width="100%" alt="Kauã Batista — back-end e engenharia de IA" />
+</div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:161b22,100:1f6feb&height=230&section=header&text=Kau%C3%A3%20Batista&fontSize=54&fontColor=ffffff&fontFamily=Fira%20Code&animation=fadeIn&desc=back-end%20%E2%80%A2%20ai%20engineering&descSize=19&descAlignY=63&descColor=9fb6d4" width="100%" alt="Kauã Batista — back-end • AI engineering" />
+<div align="center">
+  <a href="https://kauabsousatech.github.io/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1400&color=C89B3C&center=true&vCenter=true&width=620&lines=Java+%2B+Spring+Boot+no+back-end;Python+%2B+LLMs+rumo+a+AI+Engineering;Construindo+APIs+que+pensam;8%C2%BA+semestre+de+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o" alt="Java + Spring Boot no back-end; Python + LLMs rumo a AI Engineering" />
+  </a>
+</div>
 
-<a href="https://github.com/kauabsousatech">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1300&color=58A6FF&center=true&vCenter=true&width=620&lines=Java+%2B+Spring+Boot+no+back-end;Python+%2B+LLMs+rumo+a+AI+Engineering;Construindo+APIs+que+pensam;8%C2%BA+semestre+de+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o"
-    alt="Java + Spring Boot no back-end • Python + LLMs rumo a AI Engineering"
-  />
-</a>
+<div align="center">
 
-<p>
   <a href="https://github.com/kauabsousatech?tab=followers">
-    <img src="https://img.shields.io/github/followers/kauabsousatech?style=for-the-badge&label=seguidores&color=1f6feb&labelColor=0d1117" alt="Seguidores" />
+    <img src="https://img.shields.io/github/followers/kauabsousatech?style=for-the-badge&label=seguidores&labelColor=131313&color=20201F&logo=github&logoColor=C89B3C" alt="Seguidores" />
   </a>
   <a href="https://github.com/kauabsousatech?tab=repositories">
-    <img src="https://img.shields.io/badge/reposit%C3%B3rios-9-1f6feb?style=for-the-badge&labelColor=0d1117" alt="Repositórios" />
+    <img src="https://img.shields.io/badge/reposit%C3%B3rios-9-20201F?style=for-the-badge&labelColor=131313&logo=github&logoColor=C89B3C" alt="Repositórios" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=kauabsousatech&style=for-the-badge&color=8957e5&label=visitas" alt="Visitas no perfil" />
+  <img src="https://komarev.com/ghpvc/?username=kauabsousatech&style=for-the-badge&color=C89B3C&label=visitas" alt="Visitas no perfil" />
   <a href="https://x.com/Kauasousatech">
-    <img src="https://img.shields.io/badge/X-%40Kauasousatech-0d1117?style=for-the-badge&logo=x&logoColor=ffffff" alt="X / Twitter" />
+    <img src="https://img.shields.io/badge/X-%40Kauasousatech-20201F?style=for-the-badge&logo=x&logoColor=E5E2E1&labelColor=131313" alt="X / Twitter" />
   </a>
-  <a href="https://kauabsousatech.github.io/kakasousadev.github.io/">
-    <img src="https://img.shields.io/badge/portf%C3%B3lio-online-8957e5?style=for-the-badge&logo=googlechrome&logoColor=ffffff&labelColor=0d1117" alt="Portfólio" />
+  <a href="https://kauabsousatech.github.io/">
+    <img src="https://img.shields.io/badge/portf%C3%B3lio-online-C89B3C?style=for-the-badge&logo=googlechrome&logoColor=131313&labelColor=131313" alt="Portfólio" />
   </a>
-</p>
 
 </div>
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## 🔥 Sobre mim
 
@@ -35,7 +34,7 @@
 
 Me chamo **Kauã Batista de Sousa** e sou estudante de Engenharia de IA. Estou no **8º semestre de Ciência da Computação** e meu dia a dia é dividido entre brincar com agentes de IA e com Marketing Digital.
 
-Enquanto tiver token largo um agente pra resolver o trabalho chato, um canal dark, UGC de afiliado ou sistema meu.
+Enquanto tiver token largo: um agente pra resolver o trabalho chato, um canal dark, UGC de afiliado ou sistema meu.
 
 ```console
 kaua@dev:~$ whoami
@@ -54,48 +53,48 @@ kaua@dev:~$ cat foco.txt
 - 🛠️ construindo projetos que juntam API + automação + IA
 - 🎮 muito de vez em quando codo bobagem
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## 🛠️ Stack
 
 **Back-end & dados**
 
 <p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white" alt="Spring Security" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Java-2A2A2A?style=for-the-badge&logo=openjdk&logoColor=C89B3C" alt="Java" />
+  <img src="https://img.shields.io/badge/Spring_Boot-2A2A2A?style=for-the-badge&logo=springboot&logoColor=C89B3C" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/Spring_Security-2A2A2A?style=for-the-badge&logo=springsecurity&logoColor=C89B3C" alt="Spring Security" />
+  <img src="https://img.shields.io/badge/PostgreSQL-2A2A2A?style=for-the-badge&logo=postgresql&logoColor=C89B3C" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MySQL-2A2A2A?style=for-the-badge&logo=mysql&logoColor=C89B3C" alt="MySQL" />
+  <img src="https://img.shields.io/badge/C%2B%2B-2A2A2A?style=for-the-badge&logo=cplusplus&logoColor=C89B3C" alt="C++" />
 </p>
 
 **IA & automação — em estudo**
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI API" />
-  <img src="https://img.shields.io/badge/MCP-1f6feb?style=for-the-badge&logoColor=white" alt="Model Context Protocol" />
+  <img src="https://img.shields.io/badge/Python-2A2A2A?style=for-the-badge&logo=python&logoColor=C89B3C" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-2A2A2A?style=for-the-badge&logo=fastapi&logoColor=C89B3C" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/OpenAI_API-2A2A2A?style=for-the-badge&logo=openai&logoColor=C89B3C" alt="OpenAI API" />
+  <img src="https://img.shields.io/badge/MCP-2A2A2A?style=for-the-badge&logoColor=C89B3C" alt="Model Context Protocol" />
 </p>
 
 **Ferramentas**
 
 <p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Insomnia-4000BF?style=for-the-badge&logo=insomnia&logoColor=white" alt="Insomnia" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Git-2A2A2A?style=for-the-badge&logo=git&logoColor=C89B3C" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-2A2A2A?style=for-the-badge&logo=github&logoColor=C89B3C" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Insomnia-2A2A2A?style=for-the-badge&logo=insomnia&logoColor=C89B3C" alt="Insomnia" />
+  <img src="https://img.shields.io/badge/Docker-2A2A2A?style=for-the-badge&logo=docker&logoColor=C89B3C" alt="Docker" />
+  <img src="https://img.shields.io/badge/Linux-2A2A2A?style=for-the-badge&logo=linux&logoColor=C89B3C" alt="Linux" />
 </p>
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## 🧠 AI Engineering — trilha de estudos
 
 Meu objetivo não é só "usar ChatGPT": é entender o que acontece entre o prompt e a resposta, e como entregar isso de forma confiável dentro de um sistema.
 
-| Trilha | O que estou estudando | Progresso |
-| :------ | :--------------------- | :-------- |
+| Trilha | O que estou estudando |
+| :------ | :--------------------- |
 | **Fundamentos de LLM** | tokens, janela de contexto, embeddings, temperatura, custo por token |
 | **Prompt Engineering** | few-shot, *structured output* (JSON Schema), function calling |
 | **RAG** | chunking, busca vetorial, re‑ranking, citação de fontes |
@@ -104,62 +103,53 @@ Meu objetivo não é só "usar ChatGPT": é entender o que acontece entre o prom
 | **Evals & observabilidade** | golden set, testes de regressão, tracing de chamadas |
 | **Deploy & custo** | cache, filas, rate limit, monitoramento de gasto |
 
+<img src="assets/divider.svg" width="100%" alt="" />
+
 ## 🚀 Projetos em destaque
 
 | Projeto | O que é |
 | :------ | :------ |
-| [**garimpo**](https://github.com/kauabsousatech/garimpo) | Prospecção open source do Google Maps ao Pix: acha negócios, gera site‑prévia, conversa no WhatsApp e cobra. Expoe API para agentes (Claude Code, Codex, n8n). |
-| [**aprendendo-api-rest**](https://github.com/kauabsousatech/aprendendo-api-rest) | API REST de controle de estoque com autenticação via Spring Security. |
-| [**kakasousadev.github.io**](https://github.com/kauabsousatech/kakasousadev.github.io) | Meu portfólio — [versão online](https://kauabsousatech.github.io/kakasousadev.github.io/). |
+| [**garimpo**](https://github.com/kauabsousatech/garimpo) | Prospecção open source do Google Maps ao Pix: acha negócios, gera site‑prévia, conversa no WhatsApp e cobra. Expõe API para agentes (Claude Code, Codex, n8n). |
+| [**aprendendo&#8209;api&#8209;rest**](https://github.com/kauabsousatech/aprendendo-api-rest) | API REST de controle de estoque com autenticação via Spring Security. |
+| [**portfólio**](https://github.com/kauabsousatech/kauabsousatech.github.io) | Meu portfólio — [versão online](https://kauabsousatech.github.io/). |
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## 📊 Estatísticas
 
 <div align="center">
 
 <img
-  src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kauabsousatech&theme=github_dark"
-  alt="Resumo do perfil"
-  width="100%"
+  src="https://streak-stats.demolab.com?user=kauabsousatech&theme=dark&hide_border=true&background=131313&ring=C89B3C&fire=C89B3C&currStreakLabel=C89B3C&sideLabels=E5E2E1&dates=8E9192&currStreakNum=E5E2E1&sideNums=E5E2E1&locale=pt_BR"
+  alt="Sequência de contribuições"
+  height="180"
 />
 
 <p>
   <img
-    src="https://streak-stats.demolab.com?user=kauabsousatech&theme=tokyonight&hide_border=true&background=0D1117&locale=pt_BR&ring=58A6FF&fire=8957E5&currStreakLabel=58A6FF"
-    alt="Sequência de contribuições"
-    height="165"
+    src="https://github-readme-stats.vercel.app/api?username=kauabsousatech&show_icons=true&rank_icon=github&bg_color=131313&title_color=C89B3C&icon_color=C89B3C&text_color=E5E2E1&border_color=444748&locale=pt-br"
+    alt="Estatísticas de commits, PRs e issues"
+    width="49%"
   />
   <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kauabsousatech&theme=github_dark"
-    alt="Commits, PRs e issues"
-    height="165"
-  />
-</p>
-
-<p>
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=kauabsousatech&theme=github_dark"
-    alt="Linguagem com mais commits"
-    width="48%"
-  />
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kauabsousatech&theme=github_dark"
-    alt="Linguagens por repositório"
-    width="48%"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=kauabsousatech&layout=compact&bg_color=131313&title_color=C89B3C&text_color=E5E2E1&border_color=444748&locale=pt-br"
+    alt="Linguagens mais usadas"
+    width="49%"
   />
 </p>
 
 </div>
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
 <div align="center">
 
 *"Pense no preço que é fazer alguém pensar num mundo onde botam um preço na cabeça de quem pensa. - BK'"*
 
+<br>
+
 Quer trocar ideia sobre back-end, IA ou algum projeto? **Me chama** — [@kauabsousatech](https://github.com/kauabsousatech)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,55:161b22,100:0d1117&height=120&section=footer" width="100%" alt="" />
+<sub>© 2026 Kauã Batista de Sousa · Brasil</sub>
 
 </div>
