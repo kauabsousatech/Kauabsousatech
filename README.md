@@ -46,14 +46,14 @@ kaua@tech:~$ cat foco.txt
 
 ## Projetos que estou trabalhando
 
-Automação orientada a produção, APIs para agentes, Forks e brincadeirinhas.
+Engenharia de IA aplicada: agentes, RAG, evals, extração estruturada e automação de AI UGC.
 
 | Projeto | Stack | O que é |
 | :------ | :---- | :------ |
-| [**Fork: garimpo**](https://github.com/kauabsousatech/garimpo) | TypeScript · API para agentes · Automação | Pipeline open source de prospecção do Google Maps ao Pix: encontra negócios locais, gera site de prévia, faz a abordagem no WhatsApp e expõe API para agentes como Claude Code, Codex e n8n. |
-| [**aprendendo&#8209;api&#8209;rest**](https://github.com/kauabsousatech/aprendendo-api-rest) | Java · Spring Boot · Security | API REST de controle de estoque com autenticação via Spring Boot e Spring Security, com endpoints estruturados, validação e integridade dos dados relacionais. |
-| [**Gerador de mensagem e imagem**](https://github.com/kauabsousatech/Gerador-de-mensagem-automatica-com-meme) | Java · Automação server-side | Aplicação server-side em Java para composição programática de texto sobre imagem e envio automatizado de mensagens. |
-| [**Tamagoat**](https://github.com/kauabsousatech/tamagoat) | Tamagochi mogger | Joguinho tamagochi-like de personagem 67 42 moggado beta. Bobagem. |
+| [**garimpo-ugc**](https://github.com/kauabsousatech/garimpo-ugc) | TypeScript · AI UGC · API para agentes | Variação open source do Garimpo (matheusmongarde/garimpo) voltada para prospecção e produção de criativos AI UGC Ads: qualificação de leads, skills de UGC com IA, abordagem no WhatsApp, contrato/Pix e API para agentes. |
+| [**docstruct-api**](https://github.com/kauabsousatech/docstruct-api) | Python · FastAPI · Pydantic · Ollama | API assíncrona de extração estruturada de documentos com validação JSON estrita, retry automático, fallback local via Ollama e contagem de tokens e custo. *(Em construção)* |
+| [**hybrid-rag-evals**](https://github.com/kauabsousatech/hybrid-rag-evals) | Python · pgvector · BM25 · RAGAS · Langfuse | Pipeline de RAG híbrido (busca vetorial + BM25 + reranking) com citações verificáveis de fontes e suíte automatizada de evals e tracing. *(Em construção)* |
+| [**mcp-guardrails-agent**](https://github.com/kauabsousatech/mcp-guardrails-agent) | Python · MCP · LangGraph · Langfuse | Agente autônomo conectado a MCP Server próprio com guardrails de entrada/saída, tracing de ferramentas e testes adversariais contra prompt injection. *(Em construção)* |
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
