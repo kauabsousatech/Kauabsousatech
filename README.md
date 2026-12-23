@@ -50,7 +50,7 @@ Engenharia de IA aplicada: agentes, RAG, evals, extração estruturada e automa�
 
 | Projeto | Stack | O que é |
 | :------ | :---- | :------ |
-| [**garimpo-ugc**](https://github.com/kauabsousatech/garimpo-ugc) | TypeScript · AI UGC · API para agentes | Variação open source do Garimpo (matheusmongarde/garimpo) voltada para prospecção e produção de criativos AI UGC Ads: qualificação de leads, skills de UGC com IA, abordagem no WhatsApp, contrato/Pix e API para agentes. |
+| [**garimpo-ugc**](https://github.com/kauabsousatech/garimpo-ugc) | TypeScript · AI UGC · API para agentes | Fork open source do Garimpo (matheusmongarde/garimpo) voltado para prospecção e produção de criativos AI UGC Ads: qualificação de leads, skills de UGC com IA, abordagem no WhatsApp, contrato/Pix e API para agentes. |
 | [**docstruct-api**](https://github.com/kauabsousatech/docstruct-api) | Python · FastAPI · Pydantic · Ollama | API assíncrona de extração estruturada de documentos com validação JSON estrita, retry automático, fallback local via Ollama e contagem de tokens e custo. *(Em construção)* |
 | [**hybrid-rag-evals**](https://github.com/kauabsousatech/hybrid-rag-evals) | Python · pgvector · BM25 · RAGAS · Langfuse | Pipeline de RAG híbrido (busca vetorial + BM25 + reranking) com citações verificáveis de fontes e suíte automatizada de evals e tracing. *(Em construção)* |
 | [**mcp-guardrails-agent**](https://github.com/kauabsousatech/mcp-guardrails-agent) | Python · MCP · LangGraph · Langfuse | Agente autônomo conectado a MCP Server próprio com guardrails de entrada/saída, tracing de ferramentas e testes adversariais contra prompt injection. *(Em construção)* |
