@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg?v=2" width="100%" alt="Kauã Sousa — Back-end e Engenharia de IA aplicada" />
+  <img src="assets/banner.svg?v=3" width="100%" alt="Kauã Sousa — Back-end e Engenharia de IA aplicada" />
 </div>
 
 <div align="center">
