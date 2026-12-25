@@ -20,6 +20,9 @@
   <a href="https://x.com/Kauasousatech">
     <img src="https://img.shields.io/badge/X-%40Kauasousatech-20201F?style=for-the-badge&logo=x&logoColor=E5E2E1&labelColor=131313" alt="X / Twitter" />
   </a>
+  <a href="https://instagram.com/kauabsousatech">
+    <img src="https://img.shields.io/badge/Instagram-%40kauabsousatech-20201F?style=for-the-badge&logo=instagram&logoColor=E5E2E1&labelColor=131313" alt="Instagram" />
+  </a>
   <a href="https://kauabsousatech.github.io/">
     <img src="https://img.shields.io/badge/portf%C3%B3lio-online-C89B3C?style=for-the-badge&logo=googlechrome&logoColor=131313&labelColor=131313" alt="Portfólio" />
   </a>
@@ -44,16 +47,16 @@ kaua@tech:~$ cat foco.txt
 
 <sub>REPOSITÓRIOS NO GITHUB</sub>
 
-## Projetos que estou trabalhando
+## Projetos que estou estudando
 
 Engenharia de IA aplicada: agentes, RAG, evals, extração estruturada e automação de AI UGC.
 
 | Projeto | Stack | O que é |
 | :------ | :---- | :------ |
-| [**garimpo-ugc**](https://github.com/kauabsousatech/garimpo-ugc) | TypeScript · AI UGC · API para agentes | Fork open source do Garimpo (matheusmongarde/garimpo) voltado para prospecção e produção de criativos AI UGC Ads: qualificação de leads, skills de UGC com IA, abordagem no WhatsApp, contrato/Pix e API para agentes. |
-| [**docstruct-api**](https://github.com/kauabsousatech/docstruct-api) | Python · FastAPI · Pydantic · Ollama | API assíncrona de extração estruturada de documentos com validação JSON estrita, retry automático, fallback local via Ollama e contagem de tokens e custo. *(Em construção)* |
-| [**hybrid-rag-evals**](https://github.com/kauabsousatech/hybrid-rag-evals) | Python · pgvector · BM25 · RAGAS · Langfuse | Pipeline de RAG híbrido (busca vetorial + BM25 + reranking) com citações verificáveis de fontes e suíte automatizada de evals e tracing. *(Em construção)* |
-| [**mcp-guardrails-agent**](https://github.com/kauabsousatech/mcp-guardrails-agent) | Python · MCP · LangGraph · Langfuse | Agente autônomo conectado a MCP Server próprio com guardrails de entrada/saída, tracing de ferramentas e testes adversariais contra prompt injection. *(Em construção)* |
+| [**garimpo-ugc**](https://github.com/kauabsousatech/garimpo-ugc) | TypeScript · AI UGC · API para agentes | Fork open source do Garimpo (matheusmongarde/garimpo) voltado para prospecção e produção de criativos AI UGC Ads: qualificação de leads, skills de UGC com IA, abordagem no WhatsApp, contrato/Pix e API para agentes. *(Licença MIT)* |
+| [**docstruct-api**](https://github.com/kauabsousatech/docstruct-api) | Python · FastAPI · Pydantic · Ollama | API assíncrona de extração estruturada de documentos com validação JSON estrita, retry automático, fallback local via Ollama e contagem de tokens e custo. *(Em construção · Q1 2027)* |
+| [**hybrid-rag-evals**](https://github.com/kauabsousatech/hybrid-rag-evals) | Python · pgvector · BM25 · RAGAS · Langfuse | Pipeline de RAG híbrido (busca vetorial + BM25 + reranking) com citações verificáveis de fontes e suíte automatizada de evals e tracing. *(Em construção · Q1 2027)* |
+| [**mcp-guardrails-agent**](https://github.com/kauabsousatech/mcp-guardrails-agent) | Python · MCP · LangGraph · Langfuse | Agente autônomo conectado a MCP Server próprio com guardrails de entrada/saída, tracing de ferramentas e testes adversariais contra prompt injection. *(Em construção · Q2 2027)* |
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
@@ -116,8 +119,10 @@ Não é só chamar uma API de chat: é entender o que acontece entre o prompt e 
 
 | Frente | O que é |
 | :------ | :------ |
-| **IHC & Engenharia de prompts**<br><sub>Pesquisa acadêmica</sub> | Investigação do padrão de Interação-Humano-Computador entre jovens de 14 a 20 anos e modelos de IA generativas. Em desenvolvimento. <br><sub>Arquivo — em breve</sub> |
-| **Landing pages & fluxos de IA**<br><sub>Consultoria & build</sub> | Landing pages de alta conversão com captura de leads automatizada, integrações de WhatsApp e agentes, e back-ends de API sob medida para fundadores e negócios digitais. <br><sub>Aberto para projetos · [Solicitar escopo](https://x.com/Kauasousatech)</sub> |
+| [**IHC & Engenharia de prompts**](https://kauabsousatech.github.io/pesquisa/ihc-prompts/)<br><sub>Pesquisa acadêmica · TCC</sub> | TCC em Ciência da Computação (UDF): estudo quase-experimental (AB/BA) em sessão presencial de 180 min com jovens de 14 a 20 anos, medindo o impacto da Engenharia de Prompts na usabilidade (SUS), carga mental (NASA-R-TLX), re-prompts e edição humana (Levenshtein). <br><sub>TCC 1 concluído · TCC 2 aguardando CEP</sub> |
+| [**Landing pages & fluxos de IA**](https://kauabsousatech.github.io/servicos/landing-pages/)<br><sub>Consultoria & build</sub> | Landing pages sob medida para negócios locais, prestadores de serviço e operações digitais, com foco em WhatsApp, captura de leads e automações com IA. Formatos Essencial, Hospedagem & Manutenção e Automação & IA, com demos ao vivo. <br><sub>Aberto para projetos · [Solicitar escopo](https://x.com/Kauasousatech)</sub> |
+| [**ArqNormas · Inteligência Normativa**](https://kauabsousatech.github.io/servicos/arqnormas/)<br><sub>Produto em desenvolvimento</sub> | Plataforma SaaS lote-first para viabilidade urbanística e enquadramento normativo no DF (PPCUB, LUOS, COE-DF, CBMDF, IPHAN e ANVISA). MVP estruturado com simulador ao vivo. <br><sub>MVP em desenvolvimento</sub> |
+| [**AI UGC Ads · Vídeos para Tráfego**](https://kauabsousatech.github.io/servicos/ugc-ads/)<br><sub>Criativos & Performance</sub> | Criativos verticais 9:16 (MP4 1080×1920, legendado e limpo) com estética nativa de celular e matriz de hooks (0–3s) para Meta Ads e TikTok Ads. Formatos Hands-Only POV, Híbrido, Documental e Matriz de Escala 3×2, com entrega em 48–72h sem envio físico de produto. <br><sub>Aberto para marcas</sub> |
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
@@ -159,8 +164,8 @@ Não é só chamar uma API de chat: é entender o que acontece entre o prompt e 
 
 <br>
 
-[GitHub](https://github.com/kauabsousatech) · [X · @Kauasousatech](https://x.com/Kauasousatech) · [Repositórios](https://github.com/kauabsousatech?tab=repositories)
+[GitHub](https://github.com/kauabsousatech) · [X · @Kauasousatech](https://x.com/Kauasousatech) · [Instagram · @kauabsousatech](https://instagram.com/kauabsousatech) · [Repositórios](https://github.com/kauabsousatech?tab=repositories)
 
-<sub>© 2026 Kauã Batista de Sousa · Brasil · Dados de github.com/kauabsousatech</sub>
+<sub>© 2026 Kauã Sousa · Brasil · Dados de github.com/kauabsousatech</sub>
 
 </div>
